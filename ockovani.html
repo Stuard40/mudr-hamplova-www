@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Očkování a prevence | MUDr. Lucie Hamplová</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="design.css">
+    <style>
+        .vax-table th { background: var(--primary); color: white; padding: 12px; text-align: left; }
+        .vax-table td { font-size: 0.9rem; padding: 12px; border-bottom: 1px solid #eee; }
+        .vax-row-povinne { border-left: 4px solid var(--primary); }
+        .vax-row-doporucene { border-left: 4px solid var(--secondary); }
+        
+        .badge-full { background: #e8f5e9; color: #2e7d32; padding: 4px 8px; border-radius: 4px; font-weight: 600; font-size: 0.8rem; }
+        .badge-partial { background: #fff3e0; color: #ef6c00; padding: 4px 8px; border-radius: 4px; font-weight: 600; font-size: 0.8rem; }
+
+        .info-section { margin-top: 50px; }
+        .info-card { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); margin-bottom: 30px; }
+        .info-card h3 { color: var(--primary-dark); margin-bottom: 15px; border-bottom: 2px solid var(--bg-light); padding-bottom: 10px; }
+        .info-card p { margin-bottom: 15px; line-height: 1.7; }
+        
+        .sources-card { background: #f1f8e9; border: 1px solid #dcedc8; padding: 25px; border-radius: 15px; margin-top: 40px; }
+        .sources-card h4 { color: #33691e; margin-bottom: 15px; }
+        .sources-card ul { list-style: none; }
+        .sources-card li { margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+        .sources-card a { color: #558b2f; text-decoration: none; font-weight: 600; }
+        .sources-card a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="notice-bar">
+        Oznámení: Ve dnech 12.–13. 2. 2026 ordinace z důvodu nemoci uzavřena. Zastupuje MUDr. Jirásková (tel: 311 623 119, v čase 08:00–10:00).
+    </div>
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">MUDr. Lucie Hamplová</a>
+            <ul class="nav-links">
+                <li><a href="o-nas.html">O nás</a></li>
+                <li><a href="hodiny.html">Ordinační hodiny</a></li>
+                <li><a href="ockovani.html">Očkování</a></li>
+                <li><a href="dovolena.html">Dovolené</a></li>
+                <li><a href="dokumenty.html">Ke stažení</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+                <li><a href="tel:+420721676006" class="btn-call">721 676 006</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <div class="page-title">
+                <h1>Očkovací kalendář a prevence</h1>
+                <p>Aktuální přehled povinných i doporučených očkování v ČR (dle vyhlášky MZČR a doporučení ČVS).</p>
+            </div>
+
+            <!-- Hlavní tabulka -->
+            <div class="card" style="margin-bottom: 40px; padding: 0; overflow: hidden;">
+                <div class="table-responsive">
+                    <table class="vax-table" style="width: 100%; border-collapse: collapse;">
+                        <thead>
+                            <tr>
+                                <th>Věk dítěte</th>
+                                <th>Nemoc / Vakcína</th>
+                                <th>Status</th>
+                                <th>Úhrada pojišťovnou</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="vax-row-povinne">
+                                <td>Od 4. dne do 6. týdne</td>
+                                <td>Tuberkulóza (TBC)</td>
+                                <td>Povinné *</td>
+                                <td><span class="badge-full">Plně hrazeno</span> <small>(*jen rizikové skupiny)</small></td>
+                            </tr>
+                            <tr class="vax-row-doporucene">
+                                <td>Od 6. týdne</td>
+                                <td>Rotavirové infekce</td>
+                                <td>Doporučené</td>
+                                <td><span class="badge-partial">Příspěvek ZP</span></td>
+                            </tr>
+                            <tr class="vax-row-povinne">
+                                <td>Od 9. týdne (2 měs.)</td>
+                                <td>Hexavakcína (1. dávka) <br><small>Záškrt, tetanus, černý kašel, obrna, žloutenka B, Hib</small></td>
+                                <td>Povinné</td>
+                                <td><span class="badge-full">Plně hrazeno</span></td>
+                            </tr>
+                            <tr class="vax-row-doporucene">
+                                <td>Od 9. týdne</td>
+                                <td>Pneumokoková onemocnění (1. dávka)</td>
+                                <td>Doporučené</td>
+                                <td><span class="badge-full">Plně hrazeno</span> <small>(při zahájení do 7. měsíce)</small></td>
+                            </tr>
+                            <tr class="vax-row-doporucene">
+                                <td>Od 9. týdne</td>
+                                <td>Meningokok typu B (1. dávka)</td>
+                                <td>Doporučené</td>
+                                <td><span class="badge-full">Plně hrazeno</span> <small>(při zahájení do 12. měsíce)</small></td>
+                            </tr>
+                            <tr class="vax-row-povinne">
+                                <td>4. měsíc</td>
+                                <td>Hexavakcína (2. dávka)</td>
+                                <td>Povinné</td>
+                                <td><span class="badge-full">Plně hrazeno</span></td>
+                            </tr>
+                            <tr class="vax-row-doporucene">
+                                <td>4. měsíc</td>
+                                <td>Pneumokoková onemocnění (2. dávka)</td>
+                                <td>Doporučené</td>
+                                <td><span class="badge-full">Plně hrazeno</span></td>
+                            </tr>
+                            <tr class="vax-row-doporucene">
+                                <td>Od 9. měsíce</td>
+                                <td>Plané neštovice</td>
+                                <td>Doporučené</td>
+                                <td><span class="badge-partial">Příspěvek ZP</span></td>
+                            </tr>
+                            <tr class="vax-row-povinne">
+                                <td>11.–13. měsíc</td>
+                                <td>Hexavakcína (3. dávka)</td>
+                                <td>Povinné</td>
+                                <td><span class="badge-full">Plně hrazeno</span></td>
+                            </tr>
+                            <tr class="vax-row-doporucene">
+                                <td>11.–15. měsíc</td>
+                                <td>Pneumokoková onemocnění (3. dávka)</td>
+                                <td>Doporučené</td>
+                                <td><span class="badge-full">Plně hrazeno</span></td>
+                            </tr>
+                            <tr class="vax-row-povinne">
+                                <td>13.–18. měsíc</td>
+                                <td>Spalničky, zarděnky, příušnice (MMR – 1. dávka)</td>
+                                <td>Povinné</td>
+                                <td><span class="badge-full">Plně hrazeno</span></td>
+                            </tr>
+                            <tr class="vax-row-doporucene">
+                                <td>13.–24. měsíc</td>
+                                <td>Meningokok typu A, C, W, Y (1. dávka)</td>
+                                <td>Doporučené</td>
+                                <td><span class="badge-full">Plně hrazeno</span> <small>(v 2. roce života)</small></td>
+                            </tr>
+                            <tr class="vax-row-doporucene">
+                                <td>Od 1 roku</td>
+                                <td>Klíšťová encefalitida, Žloutenka typu A</td>
+                                <td>Doporučené</td>
+                                <td><span class="badge-partial">Příspěvek ZP</span></td>
+                            </tr>
+                            <tr class="vax-row-povinne">
+                                <td>5.–6. rok</td>
+                                <td>MMR (2. dávka) + Záškrt, tetanus, č. kašel (přeočk.)</td>
+                                <td>Povinné</td>
+                                <td><span class="badge-full">Plně hrazeno</span></td>
+                            </tr>
+                            <tr class="vax-row-povinne">
+                                <td>10.–11. rok</td>
+                                <td>Záškrt, tetanus, č. kašel, obrna (přeočk.)</td>
+                                <td>Povinné</td>
+                                <td><span class="badge-full">Plně hrazeno</span></td>
+                            </tr>
+                            <tr class="vax-row-doporucene">
+                                <td>11.–15. rok</td>
+                                <td>Lidský papilomavirus (HPV)</td>
+                                <td>Doporučené</td>
+                                <td><span class="badge-full">Plně hrazeno</span> <small>(mezi 11. a 15. rokem)</small></td>
+                            </tr>
+                            <tr class="vax-row-doporucene">
+                                <td>14.–15. rok</td>
+                                <td>Meningokok typu B a typu A, C, W, Y</td>
+                                <td>Doporučené</td>
+                                <td><span class="badge-full">Plně hrazeno</span> <small>(v 15. roce věku)</small></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Detailní rozbor -->
+            <div class="info-section">
+                <div class="info-card">
+                    <h3>Pneumokokové nákazy</h3>
+                    <p>Vakcína zabraňuje těžkým zápalům plic, zánětům středního ucha či meningitidám. Zdravotní pojišťovny hradí očkovací látky, pokud je první dávka aplikována před uplynutím 7. měsíce věku.</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Meningokokové infekce</h3>
+                    <p>Jedná se o bakterie způsobující extrémně rychlé a život ohrožující sepse a záněty mozkových blan.</p>
+                    <ul style="margin-left: 20px; margin-bottom: 15px;">
+                        <li><strong>Typ B:</strong> Hrazeno pojišťovnou při zahájení nejpozději do dovršení 1. roku věku.</li>
+                        <li><strong>Skupiny A, C, W, Y:</strong> Hrazeno při aplikaci mezi 1. a 2. narozeninami dítěte.</li>
+                    </ul>
+                    <p><strong>Druhá šance:</strong> Obě vakcíny jsou znovu plně hrazeny pro teenagery mezi 14. a 15. narozeninami.</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Lidský papilomavirus (HPV)</h3>
+                    <p>Ochrana před rakovinou děložního čípku a dalšími onkologickými onemocněními. Pojišťovny plně hradí vakcinaci dívkám i chlapcům při zahájení mezi 11. a 15. rokem věku.</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Ostatní očkování a příspěvky</h3>
+                    <p>U očkování, která nejsou plně hrazena (Klíšťová encefalitida, Rotaviry, Žloutenka A), poskytují pojišťovny (VZP, ZP MV ČR, VoZP, OZP atd.) roční příspěvky z fondů prevence (obvykle 500 Kč až 2 000 Kč).</p>
+                </div>
+            </div>
+
+            <!-- Zdroje -->
+            <div class="sources-card">
+                <h4>Použité zdroje a užitečné odkazy:</h4>
+                <ul>
+                    <li>
+                        <span>🌐</span>
+                        <a href="https://www.nzip.cz/kategorie/6-ockovani-deti" target="_blank">Národní zdravotnický informační portál (NZIP)</a>
+                        <small>– garantováno Ministerstvem zdravotnictví ČR</small>
+                    </li>
+                    <li>
+                        <span>🌐</span>
+                        <a href="https://www.vakcinace.eu" target="_blank">Česká vakcinologická společnost ČLS JEP</a>
+                        <small>– odborné metodiky a doporučení</small>
+                    </li>
+                    <li>
+                        <span>📄</span>
+                        <a href="https://www.zakonyprolidi.cz/cs/1997-48" target="_blank">Zákon č. 48/1997 Sb., o veřejném zdravotním pojištění</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container footer-bottom">
+            &copy; 2026 MUDr. Lucie Hamplová | Všechna práva vyhrazena.
+        </div>
+    </footer>
+</body>
+</html>

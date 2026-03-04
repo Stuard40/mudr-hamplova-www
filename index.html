@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUDr. Lucie Hamplová | Úvod</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="design.css">
+    <style>
+        .hero {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            align-items: center;
+            padding: 80px 0;
+            gap: 60px;
+        }
+        .hero-text h1 { font-size: 3.2rem; margin-bottom: 25px; line-height: 1.2; color: var(--primary-dark); }
+        .hero-text p { font-size: 1.25rem; margin-bottom: 35px; color: #546e7a; }
+        .hero-img-box { position: relative; }
+        .hero-img { 
+            width: 100%; 
+            border-radius: 30px; 
+            box-shadow: 20px 20px 60px rgba(0,0,0,0.1);
+            display: block;
+        }
+        @media (max-width: 768px) { 
+            .hero { grid-template-columns: 1fr; text-align: center; padding: 40px 0; }
+            .hero-text h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="notice-bar">
+        Oznámení: Ve dnech 12.–13. 2. 2026 ordinace z důvodu nemoci uzavřena. Zastupuje MUDr. Jirásková (tel: 311 623 119, v čase 08:00–10:00).
+    </div>
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">MUDr. Lucie Hamplová</a>
+            <ul class="nav-links">
+                <li><a href="o-nas.html">O nás</a></li>
+                <li><a href="hodiny.html">Ordinační hodiny</a></li>
+                <li><a href="ockovani.html">Očkování</a></li>
+                <li><a href="dovolena.html">Dovolené</a></li>
+                <li><a href="dokumenty.html">Ke stažení</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+                <li><a href="tel:+420721676006" class="btn-call">721 676 006</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <section class="hero">
+                <div class="hero-text">
+                    <h1>S láskou a péčí o vaše nejmenší</h1>
+                    <p>Praktický lékař pro děti a dorost v Berouně. Moderní přístup, profesionální péče a přátelské prostředí pro vaše děti.</p>
+                    <a href="hodiny.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 35px;">Kdy nás navštívit?</a>
+                </div>
+                <div class="hero-img-box">
+                    <img src="img/pediatrie-interier-doktorka.png" alt="Interiér pediatrické ordinace s usměvavou lékařkou" class="hero-img">
+                </div>
+            </section>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; margin-bottom: 60px;">
+                <div class="card">
+                    <h3>Aktuálně v ordinaci</h3>
+                    <p>Právě se připravujeme na jarní sezónu. Nezapomeňte na preventivní prohlídky a včasné očkování.</p>
+                    <a href="aktuality.html" style="color: var(--primary); font-weight: 600; display: inline-block; margin-top: 15px;">Více aktualit &rarr;</a>
+                </div>
+                <div class="card">
+                    <h3>Rychlý kontakt</h3>
+                    <p><strong>Telefon:</strong> 721 676 006</p>
+                    <p><strong>Adresa:</strong> Švermova 1591, Beroun</p>
+                    <p style="margin-top: 10px; font-size: 0.9rem; color: #666;">Pro nemocné není nutné se předem objednávat. Stačí přijít v určený čas.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <h4 style="margin-bottom: 20px;">MUDr. Lucie Hamplová</h4>
+                <p style="opacity: 0.8;">Pediatrická ordinace Beroun.<br>Vaše zdraví je naší prioritou.</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 20px;">Navigace</h4>
+                <ul style="list-style: none;">
+                    <li><a href="o-nas.html" style="color: white; text-decoration: none; opacity: 0.8;">O nás</a></li>
+                    <li><a href="hodiny.html" style="color: white; text-decoration: none; opacity: 0.8;">Ordinační hodiny</a></li>
+                    <li><a href="kontakt.html" style="color: white; text-decoration: none; opacity: 0.8;">Kontakt</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 20px;">Důležité</h4>
+                <p style="opacity: 0.8; font-size: 0.9rem;">Nemocní pacienti starší 2 let musí v ordinaci používat respirátor.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 MUDr. Lucie Hamplová | Všechna práva vyhrazena.
+        </div>
+    </footer>
+</body>
+</html>

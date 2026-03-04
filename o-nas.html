@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O nás | MUDr. Lucie Hamplová</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="design.css">
+    <style>
+        .staff-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        .staff-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            text-align: center;
+            border-top: 6px solid var(--primary);
+        }
+        .staff-icon {
+            width: 80px;
+            height: 80px;
+            background: #e0f2f1;
+            color: var(--primary-dark);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2rem;
+        }
+        .staff-card h2 { margin-bottom: 10px; color: var(--primary-dark); }
+        .staff-card .role { 
+            color: var(--primary); 
+            font-weight: 700; 
+            text-transform: uppercase; 
+            letter-spacing: 1px; 
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+        .staff-card p { color: #546e7a; line-height: 1.7; }
+        
+        @media (max-width: 768px) {
+            .staff-section { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="notice-bar">
+        Oznámení: Ve dnech 12.–13. 2. 2026 ordinace z důvodu nemoci uzavřena. Zastupuje MUDr. Jirásková (tel: 311 623 119, v čase 08:00–10:00).
+    </div>
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">MUDr. Lucie Hamplová</a>
+            <ul class="nav-links">
+                <li><a href="o-nas.html">O nás</a></li>
+                <li><a href="hodiny.html">Ordinační hodiny</a></li>
+                <li><a href="ockovani.html">Očkování</a></li>
+                <li><a href="dovolena.html">Dovolené</a></li>
+                <li><a href="dokumenty.html">Ke stažení</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+                <li><a href="tel:+420721676006" class="btn-call">721 676 006</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <div class="page-title">
+                <h1>O naší ordinaci</h1>
+                <p>Poznejte tým, který pečuje o zdraví vašich dětí.</p>
+            </div>
+            
+            <div class="staff-section">
+                <!-- Karta Lékařky -->
+                <div class="staff-card">
+                    <div class="staff-icon">🩺</div>
+                    <h2>MUDr. Lucie Hamplová</h2>
+                    <span class="role">Lékařka</span>
+                    <p>Dlouholetá praxe v pediatrii a důraz na individuální přístup ke každému malému pacientovi. Pravidelně se účastníme odborných seminářů, abychom poskytovali tu nejlepší moderní péči založenou na aktuálních poznatcích medicíny.</p>
+                </div>
+
+                <!-- Karta Sestry -->
+                <div class="staff-card">
+                    <div class="staff-icon">📋</div>
+                    <h2>Jana Veverková</h2>
+                    <span class="role">Zdravotní sestra</span>
+                    <p>Zkušená sestra s empatií a trpělivostí, která vám pomůže s administrativou i přípravou dětí na vyšetření. V naší ordinaci se snažíme o co nejkratší čekací doby a příjemné prostředí pro děti i rodiče.</p>
+                </div>
+            </div>
+
+            <!-- Karta Zástupu -->
+            <div class="card" style="border-left: 6px solid var(--accent); margin-bottom: 50px;">
+                <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 15px;">
+                    <div style="font-size: 1.5rem;">🏥</div>
+                    <h3 style="color: var(--primary-dark);">Zastupující lékař (při nepřítomnosti)</h3>
+                </div>
+                <div style="padding-left: 45px;">
+                    <h4 style="margin-bottom: 5px;">MUDr. Ivana Jirásková</h4>
+                    <p style="margin-bottom: 10px;"><strong>Adresa:</strong> Plzeňská 1880, 266 01 Beroun</p>
+                    <p style="margin-bottom: 10px;"><strong>Telefon:</strong> <a href="tel:+420311623119" style="color: var(--primary-dark); font-weight: 700; text-decoration: none;">311 623 119</a></p>
+                    <p style="margin-bottom: 10px;"><strong>Ordinační hodiny zástupu:</strong> 08:00 – 10:00 (oba dny)</p>
+                    <p><strong>Web:</strong> <a href="https://www.mudrjiraskova.webnode.cz" target="_blank" style="color: var(--secondary); text-decoration: none;">www.mudrjiraskova.webnode.cz</a></p>
+                </div>
+            </div>
+
+            <!-- Pojišťovny zůstávají -->
+            <div class="card">
+                <h3 style="margin-bottom: 25px; color: var(--primary-dark); text-align: center;">Smluvní pojišťovny</h3>
+                <p style="margin-bottom: 30px; text-align: center;">Naše ordinace spolupracuje s těmito zdravotními pojišťovnami:</p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; text-align: center;">
+                    <div style="padding: 20px; background: #f9f9f9; border-radius: 12px; font-weight: 700; color: var(--primary-dark); border: 1px solid #eee;">VZP (111)</div>
+                    <div style="padding: 20px; background: #f9f9f9; border-radius: 12px; font-weight: 700; color: var(--primary-dark); border: 1px solid #eee;">VoZP (201)</div>
+                    <div style="padding: 20px; background: #f9f9f9; border-radius: 12px; font-weight: 700; color: var(--primary-dark); border: 1px solid #eee;">ČPZP (205)</div>
+                    <div style="padding: 20px; background: #f9f9f9; border-radius: 12px; font-weight: 700; color: var(--primary-dark); border: 1px solid #eee;">OZP (207)</div>
+                    <div style="padding: 20px; background: #f9f9f9; border-radius: 12px; font-weight: 700; color: var(--primary-dark); border: 1px solid #eee;">ZP MV ČR (211)</div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container footer-bottom">
+            &copy; 2026 MUDr. Lucie Hamplová | Všechna práva vyhrazena.
+        </div>
+    </footer>
+</body>
+</html>

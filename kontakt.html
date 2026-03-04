@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | MUDr. Lucie Hamplová</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="design.css">
+    <style>
+        .map-wrapper {
+            height: 100%;
+            min-height: 450px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 0.9rem; color: var(--text); }
+        .form-group input, .form-group textarea { width: 100%; padding: 14px; border: 1px solid #ddd; border-radius: 10px; font-family: inherit; font-size: 0.95rem; }
+        .form-group textarea { height: 120px; resize: vertical; }
+        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(77, 182, 172, 0.1); }
+        @media (max-width: 992px) { 
+            .contact-grid { grid-template-columns: 1fr !important; }
+            .map-wrapper { min-height: 350px; margin-bottom: 30px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="notice-bar">
+        Oznámení: Ve dnech 12.–13. 2. 2026 ordinace z důvodu nemoci uzavřena. Zastupuje MUDr. Jirásková (tel: 311 623 119, v čase 08:00–10:00).
+    </div>
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">MUDr. Lucie Hamplová</a>
+            <ul class="nav-links">
+                <li><a href="o-nas.html">O nás</a></li>
+                <li><a href="hodiny.html">Ordinační hodiny</a></li>
+                <li><a href="ockovani.html">Očkování</a></li>
+                <li><a href="dovolena.html">Dovolené</a></li>
+                <li><a href="dokumenty.html">Ke stažení</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+                <li><a href="tel:+420721676006" class="btn-call">721 676 006</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <div class="page-title">
+                <h1>Kontakt</h1>
+                <p>Najdete nás v centru Berouna, v budově polikliniky.</p>
+            </div>
+
+            <!-- Horní sekce: Kontakt a Mapa vedle sebe -->
+            <div class="contact-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 40px; align-items: stretch;">
+                <div class="card" style="margin-bottom: 0;">
+                    <h3 style="margin-bottom: 20px; color: var(--primary-dark);">Kontaktní údaje</h3>
+                    <p style="margin-bottom: 15px;"><strong>Adresa:</strong><br>Švermova 1591, 266 01 Beroun</p>
+                    <p style="margin-bottom: 15px;"><strong>Telefon (akutní stavy):</strong><br><a href="tel:+420721676006" style="font-size: 1.5rem; color: var(--primary-dark); font-weight: 700; text-decoration: none;">721 676 006</a></p>
+                    <p style="margin-bottom: 10px;"><strong>E-mail:</strong><br>mudr.hamplova@seznam.cz<br>detskestrediskoberoun@seznam.cz</p>
+                    <div style="margin-top: 20px; padding-top: 15px; border-top: 1px solid #eee; font-size: 0.85rem; color: #777;">
+                        <p>Ordinace se nachází v přízemí polikliniky. Parkování přímo před budovou.</p>
+                    </div>
+                </div>
+
+                <div class="map-wrapper">
+                    <iframe frameborder="0" height="100%" width="100%" marginheight="0" marginwidth="0" scrolling="no" src="https://maps.google.com/maps?f=q&amp;source=s_q&amp;hl=cs&amp;geocode=&amp;q=%C5%A0vermova+1591+266+01+Beroun&amp;aq=&amp;sll=49.958173,14.051857&amp;sspn=0.001106,0.003047&amp;ie=UTF8&amp;hq=&amp;hnear=%C5%A0vermova+1591,+266+01+Beroun,+%C4%8Cesk%C3%A1+republika&amp;t=m&amp;ll=49.960911,14.052629&amp;spn=0.013252,0.027466&amp;z=15&amp;iwloc=A&amp;output=embed" style="border:0; min-height: 400px;"></iframe>
+                </div>
+            </div>
+
+            <!-- Dolní sekce: Upozornění a Formulář vedle sebe -->
+            <div class="contact-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 50px;">
+                <div class="card" style="background: #fff8f1; border-top: 4px solid var(--accent);">
+                    <h3 style="margin-bottom: 15px; color: #e65100;">Důležité upozornění</h3>
+                    <p style="line-height: 1.6;">E-mailovou komunikaci prosím využívejte pouze pro <strong>administrativní záležitosti</strong> (potvrzení, výpisy) nebo neurgentní objednání na preventivní prohlídky.</p>
+                    <p style="margin-top: 15px; font-weight: 700; color: #d32f2f;">Pro akutní stavy a onemocnění vždy volejte přímo do ordinace!</p>
+                </div>
+
+                <div class="card">
+                    <h3 style="margin-bottom: 20px; color: var(--primary-dark);">Napište nám</h3>
+                    <form>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                            <div class="form-group">
+                                <label for="name">Vaše jméno</label>
+                                <input type="text" id="name" placeholder="Jméno">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" placeholder="Email">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Zpráva</label>
+                            <textarea id="message" placeholder="Jak vám můžeme pomoci?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Odeslat</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container footer-bottom">
+            &copy; 2026 MUDr. Lucie Hamplová | Všechna práva vyhrazena.
+        </div>
+    </footer>
+</body>
+</html>
